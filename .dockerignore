@@ -49,3 +49,7 @@ mcp/
 # Temp files
 tmp/
 temp/
+
+# Claude Code settings (its local file saves whole commands, tokens included)
+.claude/
+**/.claude/
